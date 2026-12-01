@@ -19,7 +19,7 @@ import ListaProjetos from './components/ListaProjetos/ListaProjetos.jsx'
 
 function App() {
   useEffect(() => {
-    documento.title =`${perfil.nome} - portifolio`
+    document.title =`${perfil.nome} - portifolio`
   }, [])
 
 

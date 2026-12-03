@@ -55,7 +55,7 @@ return (
                 <Badge
                   key={habilidade}
                   texto={habilidade}
-                  cor={coresDasTecnologias[habilidade]}
+                  cor={coresDasTecnologias[habilidade.toLowerCase()]}
                 />
               ))}
             </div>

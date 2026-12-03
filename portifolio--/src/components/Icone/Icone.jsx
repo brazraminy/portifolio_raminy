@@ -58,6 +58,9 @@ const desenhos = {
   coracao: (
     <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z" />
   ),
+  estrela: (
+    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z" />
+  ),
   // SETINHA PARA BAIXO: botão de cada item da Formacao (ItemFormacao, aula 30). O CSS
   //   gira 180° quando o item abre.
   chevron: <path d="M6 9l6 6 6-6" />,

@@ -18,17 +18,17 @@ export const perfil = {
         },
         {
             id: 2,
-            curso: 'Lógica de programação com Python',
+            curso: 'Excel, básico',
             local: 'Curso online · 2025',
             descricao:
-                'Meu primeiro contato com programação: variáveis, condições, repetições e pequenos jogos no terminal.',
+                'Realizei uma formação em Excel, na qual aprendi a utilizar planilhas, organizar dados, realizar cálculos e desenvolver habilidades que contribuem para minha qualificação profissional e meu crescimento no mercado de trabalho',
         },
         {
             id: 3,
             curso: 'Ensino médio',
-            local: 'Escola estadual · 2024',
+            local: 'CETEP · 2025/2027',
             descricao:
-                'Onde comecei a me interessar por tecnologia, nas aulas de informática.',
+                'O CETEP foi onde tive meu primeiro contato com cursos na área de tecnologia, despertando meu interesse em aprender mais sobre esse universo e conhecer novas possibilidades profissionais. Essa experiência foi importante para despertar minha curiosidade e motivação para seguir na área de tecnologia.',
         },
     ],
 }

@@ -1,3 +1,11 @@
+const classesIconesTecnologia = {
+  JavaScript: 'devicon-javascript-plain colored',
+  TypeScript: 'devicon-typescript-plain colored',
+  Python: 'devicon-python-plain colored',
+  Java: 'devicon-java-plain colored',
+  Go: 'devicon-go-plain colored',
+}
+
 function FiltroTecnologias({ tecnologias, selecionada, onSelecionar }) {
   return (
     <div>
@@ -21,6 +29,12 @@ function FiltroTecnologias({ tecnologias, selecionada, onSelecionar }) {
             aria-pressed={selecionada === tec}
             onClick={() => onSelecionar(tec)}
           >
+            {classesIconesTecnologia[tec] && (
+              <i
+                className={`filtro__icone ${classesIconesTecnologia[tec]}`}
+                aria-hidden="true"
+              />
+            )}
             {tec}
           </button>
         ))}

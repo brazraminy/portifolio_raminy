@@ -17,7 +17,11 @@ function CardProjeto({ titulo, descricao, tecnologias = [], repositorio }) {
       <p className="cartao__descricao">{descricao}</p>
       <div className="lista-etiquetas">
         {tecnologias.map((tec) => (
-          <Badge key={tec} texto={tec} cor={coresDasTecnologias[tec]} />
+          <Badge
+            key={tec}
+            texto={tec}
+            cor={coresDasTecnologias[tec.toLowerCase()]}
+          />
         ))}
       </div>
       <div className="cartao__rodape">
@@ -35,7 +39,7 @@ function CardProjeto({ titulo, descricao, tecnologias = [], repositorio }) {
           onClick={curtir}
           aria-label={`Curtir ${titulo}`}
         >
-          <Icone nome="coracao" tamanho={18} />
+          <Icone nome="estrela" tamanho={18} />
           {curtidas}
         </button>
 
